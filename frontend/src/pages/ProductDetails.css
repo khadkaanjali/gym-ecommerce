@@ -1,0 +1,152 @@
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.product-details {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+}
+
+.details-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .details-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.image-section img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #f5f5f5;
+}
+
+.info-section h1 {
+  font-size: 1.75rem;
+  margin-bottom: 8px;
+}
+
+.info-section .category {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.info-section h2 {
+  font-size: 1.5rem;
+  color: #6366f1;
+  margin-bottom: 16px;
+}
+
+.info-section .description {
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.info-section .stock {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cart-btn {
+  display: inline-block;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cart-btn:hover {
+  background: #4f46e5;
+}
+
+.cart-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.cart-btn--admin {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.cart-btn--admin:hover {
+  background: #e2e8f0;
+}
+
+.related-products {
+  margin-top: 60px;
+}
+
+.related-products h2 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.related-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  transition: box-shadow 0.2s ease;
+}
+
+.related-card:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.related-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  background: #f5f5f5;
+}
+
+.related-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.related-card p {
+  color: #6366f1;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.related-card a {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: #6366f1;
+  text-decoration: none;
+  border: 1px solid #6366f1;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.related-card a:hover {
+  background: #6366f1;
+  color: #fff;
+}

@@ -1,0 +1,108 @@
+.register-page {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 40px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.register-card h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ff3b3f;
+}
+
+.register-card p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+.register-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.name-row {
+    display: flex;
+    gap: 15px;
+}
+
+.name-row input {
+    flex: 1;
+}
+
+.register-card input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.register-card input:focus {
+    border: 2px solid #ff3b3f;
+}
+
+.register-card button {
+    padding: 14px;
+    background: #ff3b3f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-card button:hover {
+    background: #d62828;
+    transform: translateY(-2px);
+}
+
+.login-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-link a {
+    color: #ff3b3f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .register-card {
+        padding: 30px 20px;
+    }
+
+    .name-row {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .register-card h1 {
+        font-size: 30px;
+    }
+}

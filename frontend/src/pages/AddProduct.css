@@ -1,0 +1,56 @@
+.add-product{
+    max-width:600px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.add-product h1{
+    text-align:center;
+    color:#ff3b3f;
+    margin-bottom:20px;
+}
+
+.add-product form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.add-product input,
+.add-product textarea{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.add-product textarea{
+    height:120px;
+    resize:none;
+}
+
+.add-product button{
+    padding:15px;
+    background:#ff3b3f;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.add-product button:hover{
+    background:#d62828;
+}
+
+.preview-image{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin:0 auto;
+    border:2px solid #eee;
+}
